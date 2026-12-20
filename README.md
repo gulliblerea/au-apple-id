@@ -66,16 +66,17 @@
 更多：[八大区域用途与选择指南](https://nbid666.com/blog/apple-id-region-guide?utm_source=github&utm_medium=repo&utm_campaign=au-region) · [苹果 ID 购买指南](https://nbid666.com/blog/apple-id-buy-guide-2026?utm_source=github&utm_medium=repo&utm_campaign=au-region)
 
 <!-- AUTO-REFRESH:START -->
-## 最新动态（2026-12-20）
+## 最新动态（2026-12-21）
 
 - 当前价格：澳洲区独享老号 **¥11.90**，有库存
-- 库存：75 件（自动发货）
-- 今日提示：拿到号先确认 App Store 地区是澳大利亚。
+- 库存：73 件（自动发货）
+- 今日提示：澳区付费应用/内购需要当地支付方式或礼品卡。
 <!-- AUTO-REFRESH:END -->
 
 <!-- UPDATE-LOG:START -->
 ## 更新记录
 
+- 2026-12-21：更新价格/库存快照，并追加一条使用提示。
 - 2026-12-20：更新价格/库存快照，并追加一条使用提示。
 - 2026-12-17：更新价格/库存快照，并追加一条使用提示。
 - 2026-12-14：更新价格/库存快照，并追加一条使用提示。
